@@ -12,9 +12,6 @@
 ![](https://streak-stats.demolab.com/?user=zakzak45&theme=dark&hide_border=false)<br/>
 
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=zakzak45&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
 ---
 [![](https://komarev.com/ghpvc/?username=zakzak45&icon=0&color=0)](https://visitcount.itsvg.in)
 
